@@ -1,6 +1,8 @@
 # 数据统计
 
-MyPaste extension `com.mypaste.data-stats` (version `1.0.6`).
+MyPaste extension `com.mypaste.data-stats` (version `1.0.7`).
+
+这个页面也列在 ⌘K 启动器里：输入 `>` 找到「统计」即可打开。
 
 按内容类型、来源与时间统计当前数据；页面只读取宿主聚合后的计数，不读取条目正文。
 
