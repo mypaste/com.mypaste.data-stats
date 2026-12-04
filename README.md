@@ -19,6 +19,12 @@ The manifest speaks MyPaste plugin protocol v3. Installation, capability mediati
   which only carries counts and form/source labels — never entry text, titles,
   or paths.
 
+## 致谢
+
+本扩展没有引入第三方代码，实现由本项目自己完成；统计只读宿主聚合后的计数。
+
+窗口、主题与剪贴板由 MyPaste 宿主提供：https://github.com/mypaste 。
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
